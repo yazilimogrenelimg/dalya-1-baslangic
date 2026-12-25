@@ -1,0 +1,28 @@
+/* AVANTAJLAR */
+.avantajlar { background: var(--vurgu); }
+.avantajlar i { font-size: 1.9rem; }
+
+/* KATEGORİLER */
+.kategori-karti {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+.kategori-karti img {
+  width: 100%;
+  aspect-ratio: 7 / 5;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.kategori-karti:hover img { transform: scale(1.05); }
+.kategori-karti span {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 0.6rem;
+  background: #fff;
+  color: var(--yazi);
+  font-weight: 700;
+}

@@ -1,0 +1,43 @@
+.hero { position: relative; }
+
+.hero-gorsel {
+  display: block;
+  width: 100%;
+  height: clamp(460px, 78vh, 760px);
+  object-fit: cover;
+}
+
+/* Fotoğrafın üstünü kaplar, kartı sol alta yerleştirir. */
+.hero-katman {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: clamp(1rem, 5vw, 4rem);
+}
+
+.hero-kart {
+  max-width: 480px;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: 1rem;
+  background: var(--ana);
+  color: #fff;
+}
+.hero-baslik {
+  font-size: clamp(2rem, 4.2vw, 3.25rem);
+  line-height: 1.08;
+}
+
+/* Slider okları: kartın üstüne gelmesin diye sağ üstte duruyor. */
+.hero .carousel-control-prev,
+.hero .carousel-control-next {
+  top: 1rem;
+  bottom: auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgb(22 33 29 / 0.55);
+  opacity: 1;
+}
+.hero .carousel-control-next { right: 1rem; }
+.hero .carousel-control-prev { left: auto; right: 5rem; }

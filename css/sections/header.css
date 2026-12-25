@@ -1,0 +1,30 @@
+.duyuru {
+  background: var(--ana);
+  color: #fff;
+  font-size: 0.925rem;
+}
+.duyuru strong { color: var(--vurgu); }
+
+.marka {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+.site-header .marka { color: var(--ana); }
+
+/* Bootstrap'in menü renklerini kendi değişkenlerimizle değiştiriyoruz. */
+.navbar {
+  --bs-nav-link-color: var(--yazi);
+  --bs-navbar-color: var(--yazi);
+  --bs-navbar-active-color: var(--ana);
+}
+.navbar .nav-link { font-weight: 500; }
+.navbar .nav-link.active { font-weight: 800; }
+.navbar .indirim-linki { color: var(--sicak); }
+
+.dropdown-menu {
+  --bs-dropdown-link-active-bg: var(--ana);
+  --bs-dropdown-link-hover-bg: var(--acik);
+  --bs-dropdown-item-padding-y: 0.6rem;
+}
